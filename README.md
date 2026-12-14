@@ -4,6 +4,12 @@ This is a complement to the official [watermill-opentelemetry](https://github.co
 
 <img src="img/watermill-opentelemetry-go-extra.png" width="1024"/>
 
+## Install
+
+```
+go get github.com/dentech-floss/watermill-opentelemetry-go-extra@v0.1.3
+```
+
 ## Usage
 
 ### For publishers
