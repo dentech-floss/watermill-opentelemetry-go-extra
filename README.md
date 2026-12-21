@@ -7,7 +7,7 @@ This is a complement to the official [watermill-opentelemetry](https://github.co
 ## Install
 
 ```
-go get github.com/dentech-floss/watermill-opentelemetry-go-extra@v0.1.3
+go get github.com/dentech-floss/watermill-opentelemetry-go-extra@v0.1.4
 ```
 
 ## Usage
